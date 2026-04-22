@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vowel Counter</title>
+</head>
+<body>
+
+  <h2>Vowel Counter</h2>
+
+  <textarea id="textInput" rows="5" cols="40" placeholder="Type your text here..."></textarea>
+  <br><br>
+
+  <button onclick="countVowels()">Count Vowels</button>
+
+  <p id="result"></p>
+
+  <script>
+    function countVowels() {
+      let text = document.getElementById("textInput").value;
+      let vowels = text.match(/[aeiou]/gi);
+      let count = vowels ? vowels.length : 0;
+
+      document.getElementById("result").innerText = "Number of vowels: " + count;
+    }
+  </script>
+
+</body>
+</html>
